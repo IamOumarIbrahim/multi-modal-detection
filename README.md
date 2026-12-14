@@ -9,6 +9,8 @@
 ![Python](https://img.shields.io/badge/Python-3.11%2B-black)
 ![License](https://img.shields.io/badge/License-Apache%202.0-black)
 
+<p>Causal temporal post-processing suppresses false drone search and rescue alerts by up to 77% with sub-millisecond decision latency.</p>
+
 <img src="figures/render_uav.png" alt="UAV search and rescue camera footprint split into dual 640x640 tiles" width="800">
 
 *Figure 1: Dual-stream unmanned aerial vehicle search and rescue pipeline splitting high-resolution video into 640×640 tiles for lightweight YOLO11n object detection.*
